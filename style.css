@@ -1,0 +1,341 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4fff4;
+}
+
+/* SECTION SPACER */
+.section-divider {
+    height: 40px;
+}
+
+/* ===== HEADER FIX ===== */
+.topbar {
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    background: var(--primary);
+    color: var(--text-invert);
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 18px;
+    white-space: nowrap;
+}
+
+/* MENU NEMPEL KE KANAN */
+.nav-menu {
+    display: flex;
+    gap: 22px;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+.nav-menu a {
+    color: var(--text-invert);
+    text-decoration: none;
+    font-weight: 500;
+    opacity: 0.95;
+}
+
+.nav-menu a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* DARK MODE BUTTON */
+.theme-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    color: var(--text-invert);
+    font-size: 18px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    background: var(--bg-section);
+    transition: background 0.3s;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    color: var(--text-muted);
+}
+
+/* INFORMATION TITLE */
+.info-title {
+    text-align: center;
+}
+
+.info-title h2 {
+    color: #155c2b;
+    font-size: 26px;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 25px;
+    flex-wrap: wrap;
+    /* TAMBAHAN AMAN */
+}
+
+.stat-card {
+    width: 240px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    border-top: 6px solid #17713a;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin: 0 auto 10px;
+}
+
+/* MENU */
+.menu-section {
+    text-align: center;
+    padding: 40px;
+}
+
+.menu-container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* TAMBAHAN AMAN */
+    gap: 25px;
+}
+
+.menu-card {
+    width: 230px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 6px solid #17713a;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.menu-btn {
+    background: linear-gradient(135deg, #1da953, #0d7332);
+    color: white;
+    padding: 10px 26px;
+    border-radius: 30px;
+    font-weight: 600;
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* KEGIATAN */
+.kegiatan {
+    text-align: center;
+    padding: 40px;
+}
+
+.kegiatan-wrapper {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    /* TAMBAHAN AMAN */
+}
+
+.kegiatan-card {
+    width: 280px;
+    border-radius: 14px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.ket {
+    padding: 15px;
+    background: #f9fff9;
+    color: #333;
+}
+
+/* VISI MISI */
+.vm-container {
+    background: linear-gradient(to right, #d8ffd8, #f3fff3);
+    padding: 40px;
+    border-radius: 18px;
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background: #155c2b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* ================= THEME VARIABLE ================= */
+:root {
+    --bg-main: #f3f6f4;
+    --bg-card: #ffffff;
+    --bg-section: #ffffff;
+
+    --text-main: #1f2937;
+    --text-muted: #6b7280;
+    --text-invert: #ffffff;
+
+    --primary: #128b3e;
+}
+
+/* ================= DARK MODE (PAKAI VARIABLE SAJA) ================= */
+body.dark {
+    --bg-main: #020617;
+    --bg-card: #0f172a;
+    --bg-section: #0f172a;
+
+    --text-main: #e5e7eb;
+    --text-muted: #94a3b8;
+    --text-invert: #ffffff;
+
+    --primary: #22c55e;
+}
+
+/* ================= GLOBAL ================= */
+body {
+    background: var(--bg-main);
+    color: var(--text-main);
+    transition: 0.3s;
+}
+
+/* ================= RESPONSIVE HP (TANPA UBAH DESKTOP) ================= */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-menu {
+        justify-content: center;
+        width: 100%;
+        margin-top: 10px;
+    }
+}
+
+/* FOOTER */
+footer {
+    background: #155c2b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background: #155c2b;
+}
+
+/* HEADER & FOOTER DARK MODE */
+body.dark .topbar {
+    background: #020617;
+}
+
+body.dark footer {
+    background: #020617;
+}
+
+/* ================= HEADER RESPONSIVE ================= */
+.nav-menu {
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .topbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-menu {
+        width: 100%;
+        justify-content: center;
+        margin: 10px 0 0;
+    }
+}
+
+.social-icons img {
+    width: 32px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+/* ================= DARK MODE FIX (WAJIB) ================= */
+body.dark {
+    background: #020617;
+}
+
+/* SEMUA SECTION & CARD IKUT GELAP */
+body.dark section,
+body.dark .stat-card,
+body.dark .menu-card,
+body.dark .kegiatan-card,
+body.dark .vm-container {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* TEXT DI DALAM CARD */
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark p,
+body.dark span {
+    color: #e5e7eb;
+}
+
+/* ================= DARK MODE FIX KEGIATAN ================= */
+body.dark .kegiatan-card {
+    background: #0f172a;
+}
+
+body.dark .kegiatan-card .ket {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+/* ================= MENU HOVER & ACTIVE ================= */
+.nav-menu a {
+    text-decoration: none;
+    position: relative;
+}
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}
+
+.nav-menu a.active {
+    text-decoration: underline;
+    font-weight: 600;
+}

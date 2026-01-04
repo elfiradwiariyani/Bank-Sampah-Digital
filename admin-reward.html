@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kelola Reward | Admin Panel</title>
+
+    <!-- global admin style -->
+    <link rel="stylesheet" href="admin-style.css">
+
+    <!-- page specific style -->
+    <link rel="stylesheet" href="admin-reward.css">
+
+    <script defer src="admin-reward.js"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo">♻️ Admin Panel</div>
+        <nav>
+            <a href="admin.html">Dashboard</a>
+            <a href="admin-verifikasi.html">Verifikasi Setoran</a>
+            <a class="active" href="admin-reward.html">Kelola Reward</a>
+            <a href="admin-sampah.html">Jenis Sampah</a>
+
+            <!-- DROPDOWN MENU LAPORAN -->
+            <div class="dropdown">
+                <button class="dropbtn">Laporan ▼</button>
+                <div class="dropdown-content">
+                    <a href="laporan-setoran.html">Laporan Setoran</a>
+                    <a href="laporan-reward.html">Laporan Reward</a>
+                    <a href="laporan-user.html">Laporan User</a>
+                </div>
+            </div>
+            <a href="admin-profil.html">Profil</a>
+        </nav>
+    </header>
+
+    <main class="container-page">
+        <section class="page-head">
+            <div>
+                <h1>Kelola Reward</h1>
+                <p>Tambah, edit, atau hapus reward yang bisa ditukar oleh pengguna.</p>
+            </div>
+
+            <div class="action-row">
+                <button id="btnAdd" class="btn-primary">+ Tambah Reward</button>
+            </div>
+        </section>
+
+        <section class="controls">
+            <input type="text" id="searchReward" placeholder="Cari reward..." />
+            <select id="filterStatus">
+                <option value="all">Semua Status</option>
+                <option value="active">Aktif</option>
+                <option value="inactive">Nonaktif</option>
+            </select>
+        </section>
+
+        <section class="reward-grid" id="rewardGrid">
+            <!-- card reward akan dirender di sini -->
+        </section>
+
+        <section class="reward-table-wrap">
+            <h3>Daftar Reward (Tabel)</h3>
+            <div class="table-scroll">
+                <table id="rewardTable">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Gambar</th>
+                            <th>Nama</th>
+                            <th>Poin</th>
+                            <th>Stok</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL: Add / Edit Reward -->
+    <div id="modalReward" class="modal">
+        <div class="modal-content">
+            <h2 id="modalTitle">Tambah Reward</h2>
+
+            <form id="rewardForm">
+                <label>Nama Reward</label>
+                <input type="text" id="r_name" required />
+
+                <div class="form-row">
+                    <div>
+                        <label>Poin</label>
+                        <input type="number" id="r_points" min="0" required />
+                    </div>
+                    <div>
+                        <label>Stok</label>
+                        <input type="number" id="r_stock" min="0" required />
+                    </div>
+                </div>
+
+                <label>Deskripsi</label>
+                <textarea id="r_desc" rows="3"></textarea>
+
+                <label>Upload Gambar (opsional)</label>
+                <input type="file" id="r_image" accept="image/*" />
+                <div class="img-preview-wrap">
+                    <img id="r_preview" src="" alt="Preview" style="display:none" />
+                </div>
+
+                <label>Status</label>
+                <select id="r_status">
+                    <option value="active">Aktif</option>
+                    <option value="inactive">Nonaktif</option>
+                </select>
+
+                <div class="modal-actions">
+                    <button type="button" class="btn-muted" id="btnCancel">Batal</button>
+                    <button type="submit" class="btn-primary" id="btnSave">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- HAPUS KONFIRM -->
+    <div id="confirmDelete" class="modal">
+        <div class="modal-content small">
+            <h3>Hapus Reward?</h3>
+            <p id="deleteLabel">Apakah Anda yakin ingin menghapus reward ini?</p>
+            <div class="modal-actions">
+                <button id="btnCancelDelete" class="btn-muted">Batal</button>
+                <button id="btnConfirmDelete" class="btn-danger">Hapus</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Bank Sampah Digital | Admin</p>
+    </footer>
+</body>
+
+</html>

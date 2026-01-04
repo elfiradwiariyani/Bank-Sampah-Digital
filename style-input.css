@@ -1,0 +1,484 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4fff4;
+}
+
+/* HEADER */
+header {
+    background: #17713a;
+    padding: 15px 40px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav .active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* MENU NEMPEL KE KANAN */
+.nav-menu {
+    display: flex;
+    gap: 22px;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+.nav-menu a {
+    color: var(--text-invert);
+    text-decoration: none;
+    font-weight: 500;
+    opacity: 0.95;
+}
+
+.nav-menu a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* ================= HEADER RESPONSIVE ================= */
+.nav-menu {
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .topbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-menu {
+        width: 100%;
+        justify-content: center;
+        margin: 10px 0 0;
+    }
+}
+
+.social-icons img {
+    width: 32px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+/* CONTENT */
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.container h2 {
+    color: #155c2b;
+}
+
+.subtext {
+    margin-bottom: 25px;
+    color: #555;
+}
+
+/* BARIS INPUT */
+.item-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    padding: 15px;
+    background: #f9fff9;
+    border-radius: 12px;
+    border-left: 5px solid #1b8f4c;
+}
+
+.item-row img {
+    width: 50px;
+    border-radius: 6px;
+}
+
+.item-row select,
+.item-row input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #bbb;
+}
+
+.remove-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    opacity: 0.8;
+}
+
+.add-btn {
+    margin-top: 10px;
+    background: #17713a;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.add-btn:hover {
+    background: #0f562c;
+}
+
+/* ESTIMASI */
+.estimasi-total {
+    text-align: center;
+    margin-top: 20px;
+    background: #e8ffe8;
+    padding: 15px;
+    border-radius: 12px;
+    color: #155c2b;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+/* SUBMIT */
+.submit-btn {
+    margin-top: 20px;
+    padding: 12px;
+    background: #17713a;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #0f562c;
+}
+
+.notif-success {
+    position: fixed;
+    top: -80px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #4CAF50;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    transition: 0.4s;
+    z-index: 9999;
+    opacity: 0;
+}
+
+.notif-success.show {
+    top: 20px;
+    opacity: 1;
+}
+
+
+/* FOOTER */
+footer {
+    background: #155c2b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.social-icons img {
+    width: 32px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+/* ================= DARK MODE (INPUT SETORAN) ================= */
+body.dark {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+/* HEADER & FOOTER */
+body.dark header,
+body.dark footer {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+/* CONTAINER FORM */
+body.dark .container {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* ITEM ROW */
+body.dark .item-row {
+    background: #020617;
+    border-left-color: #22c55e;
+}
+
+/* TEXT */
+body.dark h2,
+body.dark p,
+body.dark label,
+body.dark span {
+    color: #e5e7eb;
+}
+
+/* INPUT & SELECT */
+body.dark input,
+body.dark select {
+    background: #020617;
+    color: #e5e7eb;
+    border: 1px solid #334155;
+}
+
+/* ESTIMASI */
+body.dark .estimasi-total {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+/* ================= FLEX RESPONSIVE ================= */
+.item-row {
+    flex-wrap: wrap;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav {
+        width: 100%;
+        text-align: center;
+    }
+
+    .container {
+        margin: 20px 15px;
+    }
+
+    .item-row img {
+        width: 40px;
+    }
+}
+
+/* ================= HEADER FIX SAMA DENGAN DASHBOARD ================= */
+.topbar {
+    display: flex;
+    align-items: center;
+}
+
+.topbar nav {
+    display: flex;
+    gap: 22px;
+    margin-left: auto;
+    /* KUNCI */
+    margin-right: 15px;
+    /* mepet ke tombol 🌙 */
+}
+
+/* ================= DARK MODE SYNC DENGAN DASHBOARD ================= */
+body.dark {
+    background: #020617;
+}
+
+/* HEADER & FOOTER */
+body.dark .topbar,
+body.dark footer {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+/* CONTAINER */
+body.dark .container {
+    background: #0f172a;
+}
+
+/* TEKS */
+body.dark h2,
+body.dark p,
+body.dark label,
+body.dark span {
+    color: #e5e7eb;
+}
+
+/* INPUT */
+body.dark input,
+body.dark select {
+    background: #020617;
+    color: #e5e7eb;
+    border-color: #334155;
+}
+
+/* ITEM ROW */
+body.dark .item-row {
+    background: #020617;
+}
+
+.container {
+    border-radius: 15px;
+}
+
+body.dark .container {
+    background: #0f172a;
+}
+
+/* DARK MODE BUTTON */
+.theme-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ================= PAGE WRAPPER (SAMAIN DENGAN DASHBOARD) ================= */
+.page-wrapper {
+    padding: 60px 0;
+}
+
+/* DARK MODE BACKGROUND AREA */
+body.dark .page-wrapper {
+    background: linear-gradient(180deg, #020617, #020617);
+}
+
+/* ================= HEADER SPACING FIX ================= */
+.topbar {
+    display: flex;
+    align-items: center;
+}
+
+.topbar nav {
+    display: flex;
+    gap: 18px;
+    /* SAMA KAYAK DASHBOARD */
+    margin-left: auto;
+    /* dorong ke kanan */
+    margin-right: 12px;
+}
+
+/* MENU NEMPEL KE KANAN */
+.nav-menu {
+    display: flex;
+    gap: 22px;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+.nav-menu a {
+    color: var(--text-invert);
+    text-decoration: none;
+    font-weight: 500;
+    opacity: 0.95;
+}
+
+.nav-menu a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* ================= FILE INPUT DARK MODE ================= */
+body.dark input[type="file"] {
+    color: #e5e7eb;
+}
+
+/* Chrome / Edge */
+body.dark input[type="file"]::-webkit-file-upload-button {
+    background: #1f2937;
+    color: #e5e7eb;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+body.dark input[type="file"]::-webkit-file-upload-button:hover {
+    background: #374151;
+}
+
+/* ================= HEADER FINAL FIX ================= */
+.topbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    /* KUNCI ANTI KE POTONG */
+    gap: 12px;
+}
+
+/* NAV */
+.topbar .nav-menu {
+    display: flex;
+    flex-wrap: wrap;
+    /* KUNCI */
+    gap: 18px;
+    margin-left: auto;
+    /* dorong ke kanan */
+    align-items: center;
+}
+
+/* LINK */
+.topbar .nav-menu a {
+    white-space: nowrap;
+    /* biar nggak pecah kata */
+}
+
+/* ================= MENU HOVER & ACTIVE ================= */
+.nav-menu a {
+    text-decoration: none;
+    position: relative;
+}
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}
+
+.nav-menu a.active {
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .topbar {
+        justify-content: center;
+    }
+
+    .topbar .nav-menu {
+        width: 100%;
+        justify-content: center;
+    }
+}

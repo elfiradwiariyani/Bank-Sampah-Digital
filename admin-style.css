@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4fff4;
+}
+
+/* HEADER */
+header {
+    background: #145c2b;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+header nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: 0.25s;
+}
+
+header nav a:hover,
+header nav a.active {
+    background: #1da953;
+}
+
+/* HERO */
+.hero-admin {
+    text-align: center;
+    background: linear-gradient(to right, #dfffe2, #e9ffe9);
+    padding: 50px;
+    margin-bottom: 25px;
+}
+
+.hero-admin h1 {
+    font-size: 32px;
+    color: #145c2b;
+}
+
+/* STAT CARDS */
+.stats {
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.stat-card.admin {
+    width: 250px;
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-left: 6px solid #1da953;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card.admin h3 {
+    color: #145c2b;
+    font-weight: 600;
+}
+
+.stat-card.admin p {
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+/* ICON DI STAT BOX */
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 10px;
+    display: block;
+}
+
+/* BIAR KARTU JADI LINK BESAR */
+.stats a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* TOMBOL MINI DI DALAM KARTU */
+.stat-btn {
+    margin-top: 12px;
+    display: inline-block;
+    background: #1da953;
+    padding: 6px 16px;
+    color: white;
+    font-size: 14px;
+    border-radius: 20px;
+    transition: 0.25s;
+}
+
+.stat-btn:hover {
+    background: #145c2b;
+}
+
+/* HOVER KARTU */
+.stat-card.admin:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* ANNOUNCEMENT BOX */
+.announce {
+    background: #eaffea;
+    margin: 40px auto;
+    padding: 25px;
+    border-left: 6px solid #1da953;
+    border-radius: 12px;
+    max-width: 900px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.announce h2 {
+    color: #145c2b;
+    margin-bottom: 10px;
+}
+
+/* DROPDOWN MENU LAPORAN */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: white !important;
+    padding: 10px 14px;
+    font-family: inherit;
+    color: #145c2b;
+}
+
+.dropbtn:hover {
+    color: #1da953;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 180px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    z-index: 10;
+    overflow: hidden;
+}
+
+.dropdown-content a {
+    padding: 12px;
+    display: block;
+    text-decoration: none;
+    color: #145c2b;
+    font-size: 14px;
+}
+
+.dropdown-content a:hover {
+    background-color: #eef7f0;
+    color: #1da953;
+}
+
+/* SHOW DROPDOWN WHEN HOVER */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #145c2b;
+    color: white;
+    margin-top: 40px;
+}

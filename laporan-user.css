@@ -1,0 +1,152 @@
+body {
+    font-family: Poppins, sans-serif;
+    background: #f3f6f4;
+    margin: 0;
+}
+
+.title-wrap {
+    padding: 30px 40px 10px;
+}
+
+.filter-box,
+.chart-section,
+.table-wrap {
+    background: white;
+    margin: 20px 40px;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+}
+
+.filter-row {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+}
+
+.filter-row input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.btn-primary {
+    background: #1daa52;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-muted {
+    background: #e5e7eb;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* LEADERBOARD */
+.leaderboard {
+    display: flex;
+    gap: 20px;
+}
+
+.leader-card {
+    flex: 1;
+    background: #f9fafb;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.rank-1 {
+    border-left: 6px solid gold;
+}
+
+.rank-2 {
+    border-left: 6px solid silver;
+}
+
+.rank-3 {
+    border-left: 6px solid #cd7f32;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+td img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+/* ACTION */
+.action-btn {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-edit {
+    background: #53d148;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.btn-delete {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    width: 400px;
+    border-radius: 12px;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.chart-wrapper {
+    max-width: 600px;
+    /* 🔽 perkecil lebar */
+    height: 300px;
+    /* 🔽 perkecil tinggi */
+    margin: 0 auto;
+    /* center */
+}

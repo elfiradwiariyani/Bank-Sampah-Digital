@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Admin</title>
+
+    <script>
+        if (!localStorage.getItem("adminLogin")) {
+            window.location.href = "admin-login.html";
+        }
+    </script>
+
+    <link rel="stylesheet" href="admin-style.css">
+    <link rel="stylesheet" href="admin-profil.css">
+    <script defer src="admin-profil.js"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">♻️ Admin Panel</div>
+        <nav>
+            <a href="admin.html">Dashboard</a>
+            <a href="admin-verifikasi.html">Verifikasi Setoran</a>
+            <a href="admin-reward.html">Kelola Reward</a>
+            <a href="admin-sampah.html">Jenis Sampah</a>
+
+            <div class="dropdown">
+                <button class="dropbtn">Laporan ▼</button>
+                <div class="dropdown-content">
+                    <a href="laporan-setoran.html">Laporan Setoran</a>
+                    <a href="laporan-reward.html">Laporan Reward</a>
+                    <a href="laporan-user.html">Laporan User</a>
+                </div>
+            </div>
+
+            <a class="active" href="admin-profil.html">Profil</a>
+        </nav>
+    </header>
+
+    <!-- HEADER AESTHETIC -->
+    <section class="profile-header">
+        <div class="profile-photo-wrap">
+            <img id="fotoProfil" class="big-photo">
+        </div>
+        <h1 id="namaAdmin" class="big-name"></h1>
+        <p id="emailAdmin" class="big-email"></p>
+        <span id="roleAdmin" class="role-chip"></span>
+    </section>
+
+    <!-- CARD INFORMASI -->
+    <section class="profile-info-grid">
+
+        <div class="info-card glass">
+            <h3>Informasi Akun</h3>
+
+            <div class="info-row">
+                <span>Username</span>
+                <strong id="usernameAdmin"></strong>
+            </div>
+
+            <div class="info-row">
+                <span>No Telepon</span>
+                <strong id="telpAdmin"></strong>
+            </div>
+
+            <div class="info-row">
+                <span>Tanggal Bergabung</span>
+                <strong id="joinDate"></strong>
+            </div>
+        </div>
+
+        <div class="action-card glass">
+            <h3>Aksi</h3>
+
+            <button id="btnEditProfil" class="btn-primary large">✏️ Edit Profil</button>
+            <button id="btnChangePass" class="btn-outline large">🔐 Ganti Password</button>
+            <button id="btnLogout" class="btn-danger large">🚪 Logout</button>
+        </div>
+
+    </section>
+
+    <!-- MODAL: EDIT PROFIL -->
+    <div class="modal" id="modalEditProfil">
+        <div class="modal-content glass-modal">
+            <h2>Edit Profil Admin</h2>
+
+            <label>Nama Lengkap</label>
+            <input type="text" id="editNama">
+
+            <label>Email</label>
+            <input type="email" id="editEmail">
+
+            <label>No Telepon</label>
+            <input type="text" id="editTelp">
+
+            <label>Foto Profil</label>
+            <input type="file" id="editFoto" accept="image/*">
+
+            <div class="modal-actions">
+                <button class="btn-muted" id="closeEditProfil">Batal</button>
+                <button class="btn-primary" id="saveEditProfil">Simpan</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL: GANTI PASSWORD -->
+    <div class="modal" id="modalPassword">
+        <div class="modal-content glass-modal">
+            <h2>Ganti Password</h2>
+
+            <label>Password Lama</label>
+            <input type="password" id="oldPass">
+
+            <label>Password Baru</label>
+            <input type="password" id="newPass">
+
+            <label>Konfirmasi Password Baru</label>
+            <input type="password" id="confirmPass">
+
+            <div class="modal-actions">
+                <button class="btn-muted" id="closePassModal">Batal</button>
+                <button class="btn-primary" id="savePassword">Simpan</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Bank Sampah Digital | Administrator Panel</p>
+    </footer>
+
+</body>
+
+</html>

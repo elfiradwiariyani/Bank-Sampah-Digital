@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #e8ffe8;
+}
+
+/* HEADER */
+header {
+    background: #17713a;
+    padding: 15px 40px;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
+}
+
+/* SECTION */
+.login-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #116c35;
+}
+
+.subtitle {
+    margin-top: 5px;
+    color: #444;
+    font-size: 14px;
+}
+
+/* BOX */
+.login-box {
+    width: 350px;
+    background: white;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* INPUT */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-weight: 600;
+    color: #17713a;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    background: #f6fff6;
+    border-radius: 12px;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #bcdcbc;
+}
+
+.input-wrapper span {
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+.input-wrapper input {
+    width: 100%;
+    border: none;
+    background: none;
+    outline: none;
+    font-size: 15px;
+}
+
+/* BUTTON */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #1da953, #0b702c);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .25s;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(0, 128, 0, 0.35);
+}
+
+/* REGISTER TEXT */
+.register-text {
+    margin-top: 15px;
+    color: #333;
+}
+
+.register-text a {
+    font-weight: 600;
+    color: #17713a;
+}
+
+/* ANIMATIONS */
+.fade-in {
+    animation: fadeIn 1s ease;
+}
+
+.slide-up {
+    animation: slideUp .7s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* FOOTER */
+footer {
+    background: #155c2b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.social-icons img {
+    width: 32px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+/* ================= FLEX HEADER ================= */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* logo kiri, tombol kanan */
+    flex-wrap: wrap;
+}
+
+/* LOGO */
+header .logo {
+    font-size: 20px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* DARK MODE BUTTON */
+.theme-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* ================= DARK MODE ================= */
+body.dark {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+/* HEADER */
+body.dark header {
+    background: #020617;
+}
+
+/* TITLE & TEXT */
+body.dark .title {
+    color: #e5e7eb;
+}
+
+body.dark .subtitle,
+body.dark .register-text {
+    color: #cbd5f5;
+}
+
+/* LOGIN BOX */
+body.dark .login-box {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* INPUT */
+body.dark .input-wrapper {
+    background: #020617;
+    border-color: #334155;
+}
+
+body.dark input {
+    color: #e5e7eb;
+}
+
+/* FOOTER */
+body.dark footer {
+    background: #020617;
+}

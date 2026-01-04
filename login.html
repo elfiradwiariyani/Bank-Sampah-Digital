@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Bank Sampah Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+    <script defer src="login.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">♻️ Bank Sampah Digital</div>
+        <button id="toggleTheme" class="theme-btn">🌙</button>
+    </header>
+
+    <!-- LOGIN CONTAINER -->
+    <section class="login-section fade-in">
+
+        <h2 class="title">Selamat Datang Kembali 👋</h2>
+        <p class="subtitle">Masuk untuk melanjutkan ke dashboard Anda</p>
+
+        <div class="login-box slide-up">
+
+            <div class="input-group">
+                <label>Email</label>
+                <div class="input-wrapper">
+                    <span>📧</span>
+                    <input type="email" id="email" placeholder="Masukkan email Anda">
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Kata Sandi</label>
+                <div class="input-wrapper">
+                    <span>🔒</span>
+                    <input type="password" id="password" placeholder="Masukkan kata sandi">
+                </div>
+            </div>
+
+            <button class="login-btn" onclick="login()">Masuk</button>
+            <div id="errorBox" class="error-msg"></div>
+
+            <p class="register-text">
+                Belum punya akun?
+                <a href="register.html">Register Sekarang</a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Bank Sampah Digital | Eco Green Indonesia</p>
+
+        <div class="contact">
+            <p>Contact Me: 0821-1234-9876</p>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384031.png"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384021.png"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384017.png"></a>
+        </div>
+    </footer>
+
+</body>
+
+</html>

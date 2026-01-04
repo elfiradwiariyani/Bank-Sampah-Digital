@@ -1,0 +1,330 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f4fff4;
+}
+
+/* HEADER */
+header {
+    background: #17713a;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.judul {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 32px;
+    color: #155c2b;
+    font-weight: 700;
+}
+
+/* TIMELINE */
+/* FILTER BOX */
+.filter-box {
+    width: 80%;
+    margin: 20px auto 30px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.filter-box div {
+    display: flex;
+    flex-direction: column;
+    color: #155c2b;
+    font-weight: 600;
+}
+
+.filter-box input {
+    padding: 10px;
+    border: 1px solid #b3ddb8;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+#filterBtn,
+#resetBtn {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #17713a;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#filterBtn:hover,
+#resetBtn:hover {
+    background: #0f5529;
+}
+
+.reset {
+    background: #d9534f;
+}
+
+.reset:hover {
+    background: #aa3835;
+}
+
+/* Animasi item hide */
+.timeline-item.fade-out {
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: .2s;
+}
+
+.timeline-item.fade-in {
+    opacity: 1;
+    transform: translateX(0);
+    transition: .2s;
+}
+
+.timeline {
+    width: 80%;
+    margin: 50px auto;
+    position: relative;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+/* Garis vertical */
+.line {
+    width: 4px;
+    height: 100%;
+    background: #b7e6c7;
+    position: absolute;
+    left: 28px;
+    top: 40px;
+    z-index: -1;
+}
+
+/* ICON */
+.icon {
+    width: 55px;
+    height: 55px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    margin-right: 20px;
+    border: 3px solid #4CAF50;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 20px 25px;
+    border-radius: 16px;
+    width: 100%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+}
+
+.card h3 {
+    color: #155c2b;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.detail {
+    font-size: 15px;
+    color: #2f4f2f;
+}
+
+.tanggal {
+    font-size: 13px;
+    margin-top: 5px;
+    color: #477d55;
+}
+
+.poin {
+    display: inline-block;
+    margin-top: 10px;
+    margin-right: 10px;
+    font-weight: 700;
+}
+
+.hijau {
+    color: #2fa63c;
+}
+
+.merah {
+    color: #e53935;
+}
+
+/* STATUS */
+.status {
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: white;
+}
+
+.sukses {
+    background: #4CAF50;
+}
+
+.pending {
+    background: #f0ad4e;
+}
+
+.gagal {
+    background: #d9534f;
+}
+
+/* FOOTER */
+footer {
+    background: #155c2b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.social-icons img {
+    width: 32px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+/* =================================================
+   FINAL HEADER OVERRIDE (AMAN, TANPA UBAH DESAIN)
+   ================================================= */
+
+/* HEADER */
+header {
+    background: #17713a;
+    padding: 16px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+/* LOGO */
+header .logo {
+    font-size: 16px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* NAV */
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+    margin-right: 16px;
+    /* mepet ke tombol dark */
+}
+
+/* LINK MENU */
+header nav a {
+    color: white;
+    text-decoration: none;
+    /* MATIKAN underline lama */
+    font-size: 16px;
+    font-weight: 500;
+    position: relative;
+}
+
+/* UNDERLINE HOVER & ACTIVE (SATU GARIS) */
+header nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: white;
+    transition: 0.3s;
+}
+
+header nav a.active {
+    font-weight: 700;
+}
+
+header nav a.active::after {
+    width: 100%;
+}
+
+/* TOMBOL DARK MODE */
+.theme-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* ================= DARK MODE ================= */
+body.dark {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+body.dark header {
+    background: #020617;
+}
+
+body.dark .card {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+body.dark .filter-box div,
+body.dark .judul {
+    color: #e5e7eb;
+}
+
+body.dark input {
+    background: #020617;
+    color: #e5e7eb;
+    border-color: #334155;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    header nav {
+        width: 100%;
+        justify-content: center;
+        margin: 0;
+        flex-wrap: wrap;
+    }
+}

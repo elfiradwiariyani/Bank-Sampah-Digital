@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan User | Admin Panel</title>
+
+    <link rel="stylesheet" href="admin-style.css">
+    <link rel="stylesheet" href="laporan-user.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script defer src="laporan-user.js"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">♻️ Admin Panel</div>
+        <nav>
+            <a href="admin.html">Dashboard</a>
+            <a href="admin-verifikasi.html">Verifikasi Setoran</a>
+            <a href="admin-reward.html">Kelola Reward</a>
+            <a href="admin-sampah.html">Jenis Sampah</a>
+
+            <div class="dropdown">
+                <button class="dropbtn">Laporan ▼</button>
+                <div class="dropdown-content">
+                    <a href="laporan-setoran.html">Laporan Setoran</a>
+                    <a href="laporan-reward.html">Laporan Reward</a>
+                    <a class="active" href="laporan-user.html">Laporan User</a>
+                </div>
+            </div>
+
+            <a href="admin-profil.html">Profil</a>
+        </nav>
+    </header>
+
+    <section class="title-wrap">
+        <h1>Laporan User</h1>
+        <p>Data lengkap seluruh pengguna beserta poin dan aktivitasnya.</p>
+    </section>
+
+    <!-- FILTER -->
+    <section class="filter-box">
+        <div class="filter-row">
+            <div>
+                <label>Dari</label>
+                <input type="date" id="filterStart">
+            </div>
+            <div>
+                <label>Sampai</label>
+                <input type="date" id="filterEnd">
+            </div>
+            <div>
+                <label>Nama</label>
+                <input type="text" id="filterNama" placeholder="Cari user...">
+            </div>
+
+            <button id="btnCari" class="btn-primary">Cari</button>
+            <button id="btnReset" class="btn-muted">Reset</button>
+        </div>
+    </section>
+
+    <!-- TOP USER -->
+    <section class="chart-section">
+        <h3>Top User Berdasarkan Poin</h3>
+        <div id="topUserCard" class="leaderboard"></div>
+    </section>
+
+    <section class="chart-section">
+        <h3>Grafik Total Poin User</h3>
+
+        <div class="chart-wrapper">
+            <canvas id="chartSetoran"></canvas>
+        </div>
+    </section>
+
+    <!-- TABLE -->
+    <section class="table-wrap">
+        <h3>Daftar Pengguna</h3>
+
+        <div class="table-scroll">
+            <table id="tableUser">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Foto</th>
+                        <th>Nama</th>
+                        <th>Email</th>
+                        <th>No HP</th>
+                        <th>Alamat</th>
+                        <th>Total Setoran</th>
+                        <th>Total Berat</th>
+                        <th>Total Poin</th>
+                        <th>Tgl Daftar</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- MODAL EDIT USER -->
+    <div class="modal" id="modalUser">
+        <div class="modal-content">
+            <h3>Edit User</h3>
+
+            <label>Nama</label>
+            <input id="editNama">
+
+            <label>Email</label>
+            <input id="editEmail">
+
+            <label>No HP</label>
+            <input id="editHp">
+
+            <label>Alamat</label>
+            <input id="editAlamat">
+
+            <div class="modal-actions">
+                <button class="btn-primary" onclick="simpanUser()">Simpan</button>
+                <button class="btn-muted" onclick="tutupModal()">Batal</button>
+            </div>
+        </div>
+    </div>
+
+    <button id="btnExportCSV" class="btn-primary" style="float:right;margin-bottom:10px;">
+        Export CSV
+    </button>
+
+    <footer>
+        <p>© 2025 Bank Sampah Digital | Administrator Panel</p>
+    </footer>
+
+</body>
+
+</html>

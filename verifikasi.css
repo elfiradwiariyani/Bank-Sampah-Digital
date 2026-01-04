@@ -1,0 +1,203 @@
+.page-title {
+    text-align: center;
+    padding: 30px;
+}
+
+.page-title h1 {
+    color: #145c2b;
+    margin-bottom: 5px;
+}
+
+.verif-list {
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+.verif-card {
+    background: white;
+    border-left: 6px solid #1da953;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.verif-card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 8px;
+    margin-right: 20px;
+    object-fit: cover;
+}
+
+.verif-info p {
+    margin: 2px 0;
+}
+
+.verif-btn {
+    margin-left: auto;
+    background: #1da953;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    transition: 0.25s;
+}
+
+.verif-btn:hover {
+    background: #145c2b;
+}
+
+/* POPUP */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    width: 450px;
+}
+
+.detail-foto {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.popup-btn-group {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 6px;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+.btn.approve {
+    background: #1da953;
+    color: white;
+}
+
+.btn.reject {
+    background: #d83232;
+    color: white;
+}
+
+.btn.close {
+    background: #999;
+    color: white;
+}
+
+.date-input {
+    margin-left: 8px;
+    padding: 5px;
+    border: 1px solid #1da953;
+    border-radius: 6px;
+}
+
+.input-edit {
+    width: 100%;
+    padding: 8px 10px;
+    margin: 5px 0 12px 0;
+    border: 1px solid #1da953;
+    border-radius: 8px;
+}
+
+.popup-content label {
+    font-weight: 600;
+    color: #145c2b;
+}
+
+.popup-content {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    width: 450px;
+    max-height: 85vh;
+    overflow-y: auto;
+    /* <── SCROLL DI DALAM POPUP */
+}
+
+.edit-item-box {
+    background: #f3fff3;
+    border-left: 4px solid #1da953;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* DROPDOWN MENU LAPORAN */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: white !important;
+    padding: 10px 14px;
+    font-family: inherit;
+    color: #145c2b;
+}
+
+.dropbtn:hover {
+    color: #1da953;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 180px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    z-index: 10;
+    overflow: hidden;
+}
+
+.dropdown-content a {
+    padding: 12px;
+    display: block;
+    text-decoration: none;
+    color: #145c2b;
+    font-size: 14px;
+}
+
+.dropdown-content a:hover {
+    background-color: #eef7f0;
+    color: #1da953;
+}
+
+/* SHOW DROPDOWN WHEN HOVER */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #145c2b;
+    color: white;
+    margin-top: 120px;
+}

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reward | Bank Sampah Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reward.css">
+    <script defer src="reward.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="logo">♻️ Bank Sampah Digital</div>
+
+        <nav class="nav-menu">
+            <a href="adpl.html">Dashboard</a>
+            <a href="input setoran.html">Input Setoran</a>
+            <a href="estimasi.html">Estimasi Poin</a>
+            <a href="reward.html" class="active">Reward</a>
+            <a href="riwayat.html">Riwayat</a>
+            <a href="profil.html">Profil</a>
+        </nav>
+
+        <button id="toggleTheme" class="theme-btn">🌙</button>
+    </header>
+
+    <!-- SALDO -->
+    <section class="saldo-box">
+        <div class="saldo-icon">💰</div>
+        <div class="saldo-info">
+            <h2>Saldo Poin Kamu</h2>
+            <p id="saldoPoin">40000 Poin</p>
+        </div>
+    </section>
+
+    <!-- REWARD LIST -->
+    <section class="reward-wrapper">
+
+        <!-- TUKAR KE RUPIAH -->
+        <div class="reward-card">
+            <img src="uang.jpg">
+            <h3>Konversi Poin ke Rupiah</h3>
+            <p class="poin">100 Poin = Rp1.000</p>
+            <button class="tukar-btn" onclick="openCashForm()">
+                Tarik Dana
+            </button>
+        </div>
+
+        <!-- PULSA -->
+        <div class="reward-card">
+            <img src="pulsa.jpg">
+            <h3>Pulsa 10.000</h3>
+            <p class="poin">2500 Poin</p>
+            <button class="tukar-btn" onclick="openPulsaForm('Pulsa 10.000', 2500)">
+                Tukar Sekarang
+            </button>
+        </div>
+
+        <!-- VOUCHER -->
+        <div class="reward-card">
+            <img src="voucher.jpg">
+            <h3>Voucher Belanja</h3>
+            <p class="poin">4000 Poin</p>
+            <button class="tukar-btn" onclick="openVoucherForm('Voucher Belanja 20K', 4000)">
+                Tukar Sekarang
+            </button>
+        </div>
+
+        <!-- BARANG -->
+        <div class="reward-card">
+            <img src="tas 1.jpg">
+            <h3>Tas Eco Cantik</h3>
+            <p class="poin">5000 Poin</p>
+            <button class="tukar-btn" onclick="openBarangForm('Tas Eco Cantik', 5000)">
+                Tukar Sekarang
+            </button>
+        </div>
+
+        <!-- TUMBLER ECO -->
+        <div class="reward-card">
+            <img src="tumbler.jpg">
+            <h3>Tumbler Stainless Eco</h3>
+            <p class="poin">6000 Poin</p>
+            <button class="tukar-btn" onclick="openBarangForm('Tumbler Stainless Eco', 6000)">
+                Tukar Sekarang
+            </button>
+        </div>
+
+        <!-- BIBIT TANAMAN -->
+        <div class="reward-card">
+            <img src="pot.jpg">
+            <h3>Bibit Tanaman + Pot</h3>
+            <p class="poin">3500 Poin</p>
+            <button class="tukar-btn" onclick="openBarangForm('Bibit Tanaman + Pot', 3500)">
+                Tukar Sekarang
+            </button>
+        </div>
+
+        <!-- KAOS KOMUNITAS -->
+        <div class="reward-card">
+            <img src="kaos.jpg">
+            <h3>Kaos Komunitas Bank Sampah</h3>
+            <p class="poin">7000 Poin</p>
+            <button class="tukar-btn" onclick="openBarangForm('Kaos Komunitas Bank Sampah', 7000)">
+                Tukar Sekarang
+            </button>
+        </div>
+
+        <!-- BUKU CATATAN -->
+        <div class="reward-card">
+            <img src="notebook.jpg">
+            <h3>Buku Catatan Daur Ulang</h3>
+            <p class="poin">3000 Poin</p>
+            <button class="tukar-btn" onclick="openBarangForm('Buku Catatan Daur Ulang', 3000)">
+                Tukar Sekarang
+            </button>
+        </div>
+
+    </section>
+
+    <!-- POPUP TARIK DANA -->
+    <div id="cashPopup" class="popup">
+        <div class="popup-content">
+            <h2>Tarik Dana</h2>
+
+            <label>Jumlah Poin</label>
+            <input type="number" id="cashPoin" placeholder="Minimal 5000 poin" oninput="hitungKonversi()">
+
+            <div style="margin:10px 0; font-size:14px; color:#333">
+                <p>💰 Nilai Rupiah: <b id="rupiahView">Rp0</b></p>
+                <p>💸 Pajak Admin (5%): <b id="pajakView">Rp0</b></p>
+                <p>✅ Diterima: <b id="terimaView">Rp0</b></p>
+            </div>
+
+            <label>Bank Tujuan</label>
+            <select id="cashBank">
+                <option value="">-- Pilih Bank --</option>
+                <option>BCA</option>
+                <option>BRI</option>
+                <option>BNI</option>
+                <option>Mandiri</option>
+            </select>
+
+            <label>Nomor Rekening</label>
+            <input type="text" id="cashRek">
+
+            <label>Nama Pemilik Rekening</label>
+            <input type="text" id="cashNama">
+
+            <div class="popup-buttons">
+                <button onclick="closePopup()" class="cancel-btn">Batal</button>
+                <button onclick="confirmCash()" class="confirm-btn">Tarik</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- POPUP FORM PULSA -->
+    <div id="pulsaPopup" class="popup">
+        <div class="popup-content">
+            <h2 id="pulsaName"></h2>
+            <p><b>Poin dibutuhkan:</b> <span id="pulsaPoin"></span></p>
+
+            <label>Nomor HP:</label>
+            <input type="text" id="pulsaNomor" placeholder="08123456789">
+
+            <label>Operator:</label>
+            <select id="pulsaOperator">
+                <option>Telkomsel</option>
+                <option>XL Axiata</option>
+                <option>Indosat Ooredoo</option>
+                <option>Smartfren</option>
+                <option>Tri (3)</option>
+            </select>
+
+            <div class="popup-buttons">
+                <button onclick="closePopup()" class="cancel-btn">Batal</button>
+                <button onclick="confirmPulsa()" class="confirm-btn">Konfirmasi</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- POPUP FORM VOUCHER -->
+    <div id="voucherPopup" class="popup">
+        <div class="popup-content">
+            <h2 id="voucherName"></h2>
+            <p><b>Poin dibutuhkan:</b> <span id="voucherPoin"></span></p>
+
+            <label>Nomor HP penerima kode:</label>
+            <input type="text" id="voucherNomor" placeholder="0812xxxxx">
+
+            <p style="font-size:13px;color:#555;margin-top:5px;">
+                *Kode voucher akan dikirim & ditampilkan langsung setelah penukaran.
+            </p>
+
+            <div class="popup-buttons">
+                <button onclick="closePopup()" class="cancel-btn">Batal</button>
+                <button onclick="confirmVoucher()" class="confirm-btn">Konfirmasi</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- POPUP FORM BARANG -->
+    <div id="barangPopup" class="popup">
+        <div class="popup-content">
+            <h2 id="barangName"></h2>
+            <p><b>Poin dibutuhkan:</b> <span id="barangPoin"></span></p>
+
+            <label>Nama Penerima:</label>
+            <input type="text" id="barangNama" placeholder="Nama lengkap">
+
+            <label>Nomor HP:</label>
+            <input type="text" id="barangHP" placeholder="08xx">
+
+            <label>Alamat Lengkap:</label>
+            <textarea id="barangAlamat" placeholder="Jalan, RT/RW, Kota, Kode Pos"></textarea>
+
+            <div class="popup-buttons">
+                <button onclick="closePopup()" class="cancel-btn">Batal</button>
+                <button onclick="confirmBarang()" class="confirm-btn">Konfirmasi</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SUCCESS POPUP -->
+    <div id="successBox" class="success-notif">
+        <p id="successMessage"></p>
+    </div>
+
+    <footer>
+        <p>© 2025 Bank Sampah Digital | Eco Green Indonesia</p>
+
+        <div class="contact">
+            <p>Contact Me: 0821-1234-9876</p>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384031.png"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384021.png"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384017.png"></a>
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,370 @@
+body {
+    background: #f4faf5;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* SALDO */
+.saldo-box {
+    background: linear-gradient(135deg, #4CAF50, #2f9340);
+    width: 80%;
+    margin: 40px auto;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    color: white;
+}
+
+.saldo-icon {
+    font-size: 50px;
+    margin-right: 20px;
+}
+
+.saldo-info h2 {
+    font-size: 26px;
+    margin: 0;
+}
+
+.saldo-info p {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* GRID */
+.reward-wrapper {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.reward-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    transition: 0.25s;
+}
+
+.reward-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 25px rgba(0, 0, 0, 0.2);
+}
+
+.reward-card img {
+    width: 110px;
+    margin-bottom: 15px;
+}
+
+.reward-card .poin {
+    color: #4CAF50;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+.tukar-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #4CAF50, #2fa63c);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.tukar-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(76, 175, 80, 0.4);
+}
+
+/* POPUP */
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.45);
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.popup-content {
+    width: 340px;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    animation: fadeIn 0.25s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.popup-content input,
+.popup-content textarea,
+.popup-content select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.popup-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+}
+
+.cancel-btn,
+.confirm-btn {
+    padding: 10px 17px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.cancel-btn {
+    background: #d9534f;
+    color: white;
+}
+
+.confirm-btn {
+    background: #4CAF50;
+    color: white;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* SUCCESS BOX */
+.success-notif {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #4CAF50;
+    padding: 15px 20px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 600;
+    display: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.3s;
+}
+
+
+/* FOOTER */
+footer {
+    background: #155c2b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.social-icons img {
+    width: 32px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+
+
+/* ================= MENU HOVER & ACTIVE ================= */
+.nav-menu a {
+    text-decoration: none;
+}
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}
+
+.nav-menu a.active {
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+/* ================= DARK MODE ================= */
+body.dark {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+/* HEADER & FOOTER */
+body.dark .topbar,
+body.dark footer {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+/* CARD & BOX */
+body.dark .saldo-box,
+body.dark .reward-card,
+body.dark .popup-content,
+body.dark .success-notif {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* TEXT */
+body.dark h2,
+body.dark h3,
+body.dark p,
+body.dark span {
+    color: #e5e7eb;
+}
+
+/* INPUT */
+body.dark input,
+body.dark select,
+body.dark textarea {
+    background: #020617;
+    color: #e5e7eb;
+    border-color: #334155;
+}
+
+@media (max-width: 768px) {
+    .topbar {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .topbar .nav-menu {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* ================= FIX CARD SAMA RATA ================= */
+
+/* GRID tetap */
+.reward-wrapper {
+    align-items: stretch;
+    /* pastikan grid stretch */
+}
+
+/* CARD jadi flex column */
+.reward-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* KUNCI */
+    height: 100%;
+    /* KUNCI */
+}
+
+/* ISI CARD */
+.reward-card img {
+    margin-bottom: 15px;
+}
+
+/* TEKS & INFO */
+.reward-card h3,
+.reward-card .poin {
+    margin-bottom: 10px;
+}
+
+/* TOMBOL SELALU DI BAWAH */
+.reward-card .tukar-btn {
+    margin-top: auto;
+    /* KUNCI PALING PENTING */
+}
+
+/* ================= CENTER IMAGE DI CARD ================= */
+.reward-card img {
+    display: block;
+    /* ubah dari inline ke block */
+    margin: 0 auto 15px;
+    /* center horizontal + jarak bawah */
+}
+
+/* DARK MODE BUTTON */
+.theme-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* ================= DARK MODE ================= */
+body.dark header {
+    background: #020617;
+}
+
+/* ================= HEADER FINAL FIX ================= */
+.topbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    /* KUNCI ANTI KE POTONG */
+    gap: 12px;
+}
+
+/* NAV */
+.topbar .nav-menu {
+    display: flex;
+    flex-wrap: wrap;
+    /* KUNCI */
+    font-size: 16px;
+    gap: 18px;
+    margin-left: auto;
+    /* dorong ke kanan */
+    align-items: center;
+}
+
+/* LINK */
+.topbar .nav-menu a {
+    white-space: nowrap;
+    /* biar nggak pecah kata */
+}
+
+/* ================= MENU HOVER & ACTIVE ================= */
+.nav-menu a {
+    text-decoration: none;
+    position: relative;
+}
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}
+
+.nav-menu a.active {
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .topbar {
+        justify-content: center;
+    }
+
+    .topbar .nav-menu {
+        width: 100%;
+        justify-content: center;
+    }
+}

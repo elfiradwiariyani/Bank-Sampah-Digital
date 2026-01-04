@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Bank Sampah Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="profil.css">
+    <script defer src="profil.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="topbar">
+        <div class="logo">♻️ Bank Sampah Digital</div>
+
+        <nav>
+            <a href="adpl.html">Dashboard</a>
+            <a href="input setoran.html">Input Setoran</a>
+            <a href="estimasi.html">Estimasi Poin</a>
+            <a href="reward.html">Reward</a>
+            <a href="riwayat.html">Riwayat</a>
+            <a href="profil.html" class="active">Profil</a>
+        </nav>
+
+        <button id="toggleTheme" class="theme-btn">🌙</button>
+    </header>
+
+    </header>
+    <!-- PROFILE HEADER -->
+    <section class="profile-header">
+        <div class="avatar-wrapper">
+            <img id="profileImg" src="https://cdn-icons-png.flaticon.com/512/149/149071.png">
+            <div class="camera-btn" onclick="document.getElementById('imgInput').click()">📸</div>
+        </div>
+
+        <input type="file" id="imgInput" accept="image/*" style="display:none" onchange="changePhoto(event)">
+
+        <h2 id="nameDisplay" class="fade-in">Nama Pengguna</h2>
+        <p id="emailDisplay" class="fade-in slow">elfiradwiariyani@gmail.com</p>
+    </section>
+
+    <!-- PROFILE INFORMATION CARD -->
+    <div class="info-card slide-up">
+
+        <div class="info-row">
+            <span>Nama</span>
+            <p id="nameDisplay2">Elfira Dwi Ariyani</p>
+        </div>
+
+        <div class="info-row">
+            <span>Email</span>
+            <p id="emailDisplay2">elfiradwiariyani@gmail.com</p>
+        </div>
+
+        <div class="info-row">
+            <span>No. HP</span>
+            <p id="phoneDisplay">+62 812-3456-7890</p>
+        </div>
+
+        <div class="info-row">
+            <span>Alamat</span>
+            <p id="addressDisplay">Jl. Contoh No. 123</p>
+        </div>
+
+        <div class="info-row">
+            <span>Kecamatan</span>
+            <p id="districtDisplay">Sukodono</p>
+        </div>
+
+        <div class="info-row">
+            <span>Kota</span>
+            <p id="cityDisplay">Sidoarjo</p>
+        </div>
+
+        <div class="info-row">
+            <span>Provinsi</span>
+            <p id="provinceDisplay">Jawa Timur</p>
+        </div>
+
+    </div>
+
+    <!-- FLOAT EDIT BUTTON -->
+    <button class="edit-floating" onclick="openEdit()">Edit Profil ✏️</button>
+
+    <!-- LOGOUT BUTTON -->
+    <button class="logout-btn" onclick="openLogout()">Keluar 🚪</button>
+
+    <!-- POPUP LOGOUT -->
+    <div class="popup" id="logoutPopup">
+        <div class="popup-content">
+            <h2>Konfirmasi Logout</h2>
+            <p style="margin-bottom: 15px;">Apakah Anda yakin ingin keluar?</p>
+
+            <div class="popup-buttons">
+                <button class="cancel-btn" onclick="closeLogout()">Batal</button>
+                <button class="confirm-btn" onclick="logout()">Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- POPUP -->
+    <div class="popup" id="popup">
+        <div class="popup-content">
+
+            <h2>Edit Profil</h2>
+
+            <label>Nama</label>
+            <input type="text" id="nameInput">
+
+            <label>Email</label>
+            <input type="email" id="emailInput">
+
+            <label>Nomor HP</label>
+            <input type="text" id="phoneInput">
+
+            <label>Alamat</label>
+            <input type="text" id="addressInput">
+
+            <label>Kecamatan</label>
+            <input type="text" id="districtInput">
+
+            <label>Kota</label>
+            <input type="text" id="cityInput">
+
+            <label>Provinsi</label>
+            <input type="text" id="provinceInput">
+
+            <div class="popup-buttons">
+                <button class="cancel-btn" onclick="closeEdit()">Batal</button>
+                <button class="confirm-btn" onclick="saveEdit()">Simpan</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Bank Sampah Digital | Eco Green Indonesia</p>
+
+        <div class="contact">
+            <p>Contact Me: 0821-1234-9876</p>
+        </div>
+
+        <div class="social-icons">
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384031.png"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384021.png"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384017.png"></a>
+        </div>
+    </footer>
+
+</body>
+
+</html>

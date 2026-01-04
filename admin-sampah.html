@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenis Sampah | Admin Panel</title>
+
+    <link rel="stylesheet" href="admin-style.css">
+    <link rel="stylesheet" href="admin-sampah.css">
+    <script defer src="admin-sampah.js"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">♻️ Admin Panel</div>
+        <nav>
+            <a href="admin.html">Dashboard</a>
+            <a href="admin-verifikasi.html">Verifikasi Setoran</a>
+            <a href="admin-reward.html">Kelola Reward</a>
+            <a class="active" href="admin-sampah.html">Jenis Sampah</a>
+            <!-- DROPDOWN MENU LAPORAN -->
+            <div class="dropdown">
+                <button class="dropbtn">Laporan ▼</button>
+                <div class="dropdown-content">
+                    <a href="laporan-setoran.html">Laporan Setoran</a>
+                    <a href="laporan-reward.html">Laporan Reward</a>
+                    <a href="laporan-user.html">Laporan User</a>
+                </div>
+            </div>
+            <a href="admin-profil.html">Profil</a>
+        </nav>
+    </header>
+
+    <!-- PAGE TITLE -->
+    <section class="page-head">
+        <div>
+            <h1>Kelola Jenis Sampah</h1>
+            <p>Tambahkan jenis sampah baru, ubah poin/kg, dan kelola icon sampah.</p>
+        </div>
+
+        <div class="action-row">
+            <button id="btnAdd" class="btn-primary">+ Tambah Jenis Sampah</button>
+        </div>
+    </section>
+
+    <!-- SEARCH & FILTER -->
+    <section class="controls">
+        <input type="text" id="searchJenis" placeholder="Cari jenis sampah..." />
+        <select id="filterStatus">
+            <option value="all">Semua Status</option>
+            <option value="active">Aktif</option>
+            <option value="inactive">Nonaktif</option>
+        </select>
+    </section>
+
+    <!-- GRID CARD -->
+    <section class="sampah-grid" id="sampahGrid">
+        <!-- card by JS -->
+    </section>
+
+    <!-- TABEL -->
+    <section class="sampah-table-wrap">
+        <h3>Daftar Jenis Sampah (Tabel)</h3>
+
+        <div class="table-scroll">
+            <table id="sampahTable">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Icon</th>
+                        <th>Nama</th>
+                        <th>Poin/Kg</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- MODAL FORM -->
+    <div id="modalSampah" class="modal">
+        <div class="modal-content">
+            <h2 id="modalTitle">Tambah Jenis Sampah</h2>
+
+            <form id="sampahForm">
+                <label>Nama Jenis Sampah</label>
+                <input type="text" id="s_name" required>
+
+                <label>Poin per Kg</label>
+                <input type="number" id="s_poin" min="0" required>
+
+                <label>Icon/Gambar</label>
+                <input type="file" id="s_img" accept="image/*">
+
+                <div class="img-preview-wrap">
+                    <img id="s_preview" style="display:none;">
+                </div>
+
+                <label>Status</label>
+                <select id="s_status">
+                    <option value="active">Aktif</option>
+                    <option value="inactive">Nonaktif</option>
+                </select>
+
+                <div class="modal-actions">
+                    <button type="button" id="btnCancel" class="btn-muted">Batal</button>
+                    <button type="submit" class="btn-primary">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL HAPUS -->
+    <div id="confirmDelete" class="modal">
+        <div class="modal-content small">
+            <h3>Hapus Jenis Sampah?</h3>
+            <p id="deleteLabel"></p>
+
+            <div class="modal-actions">
+                <button id="btnCancelDelete" class="btn-muted">Batal</button>
+                <button id="btnConfirmDelete" class="btn-danger">Hapus</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Bank Sampah Digital | Admin</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verifikasi Setoran | Admin Panel</title>
+
+    <link rel="stylesheet" href="admin-style.css">
+    <link rel="stylesheet" href="verifikasi.css">
+    <script defer src="verifikasi.js"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">♻️ Admin Panel</div>
+        <nav>
+            <a href="admin.html">Dashboard</a>
+            <a class="active" href="admin-verifikasi.html">Verifikasi Setoran</a>
+            <a href="admin-reward.html">Kelola Reward</a>
+            <a href="admin-sampah.html">Jenis Sampah</a>
+            <!-- DROPDOWN MENU LAPORAN -->
+            <div class="dropdown">
+                <button class="dropbtn">Laporan ▼</button>
+                <div class="dropdown-content">
+                    <a href="laporan-setoran.html">Laporan Setoran</a>
+                    <a href="laporan-reward.html">Laporan Reward</a>
+                    <a href="laporan-user.html">Laporan User</a>
+                </div>
+            </div>
+            <a href="admin-profil.html">Profil</a>
+        </nav>
+    </header>
+
+    <section class="page-title">
+        <h1>Verifikasi Setoran Pending</h1>
+        <p>Periksa, validasi, dan tetapkan jadwal penjemputan sampah (H+2).</p>
+    </section>
+
+    <!-- LIST CARD SETORAN -->
+    <section class="verif-list" id="listSetoran">
+        <!-- Item akan di-generate lewat JS -->
+    </section>
+
+
+    <!-- ===================== -->
+    <!-- POPUP DETAIL SETORAN -->
+    <!-- ===================== -->
+    <div id="popupDetail" class="popup">
+        <div class="popup-content">
+
+            <h2>Detail Setoran</h2>
+
+            <img id="detailFoto" class="detail-foto">
+
+            <label><b>Nama:</b></label>
+            <p id="detailNama"></p>
+
+            <label><b>Alamat:</b></label>
+            <p id="detailAlamat"></p>
+
+            <label><b>Tanggal Input Setoran:</b></label>
+            <p id="detailTanggalInput"></p>
+
+            <h3>Detail Item Sampah</h3>
+            <div id="editItemsContainer"></div>
+
+            <!-- DYNAMIC ITEMS HERE -->
+            <div id="editItemsContainer"></div>
+
+            <label><b>Tanggal Pickup:</b></label>
+            <input type="date" id="detailTanggal" class="input-edit">
+
+            <!-- BUTTON GROUP -->
+            <div class="popup-btn-group">
+                <button class="btn reject" onclick="tolakSetoran()">Tolak</button>
+                <button class="btn approve" onclick="terimaSetoran()">Terima</button>
+                <button class="btn close" onclick="tutupPopup()">Tutup</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+<footer>
+    <p>© 2025 Bank Sampah Digital | Administrator Panel</p>
+</footer>
+
+</html>

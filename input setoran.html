@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Setoran | Bank Sampah Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style-input.css">
+    <script defer src="script-input.js"></script>
+    <script defer src="script.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="logo">♻️ Bank Sampah Digital</div>
+
+        <nav class="nav-menu">
+            <a href="adpl.html">Dashboard</a>
+            <a href="input setoran.html" class="active">Input Setoran</a>
+            <a href="estimasi.html">Estimasi Poin</a>
+            <a href="reward.html">Reward</a>
+            <a href="riwayat.html">Riwayat</a>
+            <a href="profil.html">Profil</a>
+        </nav>
+
+        <button id="toggleTheme" class="theme-btn">🌙</button>
+    </header>
+
+    <section class="page-wrapper">
+        <section class="container">
+            <h2>Input Setoran Sampah</h2>
+            <p class="subtext">Masukkan satu atau lebih jenis sampah dalam satu setoran.</p>
+
+            <form id="setoranForm" class="form-box">
+
+                <div id="inputList">
+                    <!-- BARIS INPUT AKAN MUNCUL DI SINI -->
+                </div>
+
+                <button type="button" id="addBtn" class="add-btn">+ Tambah Jenis Sampah</button>
+
+                <div class="estimasi-total">
+                    <p>Total Estimasi Poin: <span id="totalPoin">0</span></p>
+                </div>
+
+                <label>Upload Foto Bukti</label>
+                <input type="file" id="foto" accept="image/*">
+
+                <button type="submit" class="submit-btn">Kirim Setoran</button>
+            </form>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2025 Bank Sampah Digital | Eco Green Indonesia</p>
+
+            <div class="contact">
+                <p>Contact Me: 0821-1234-9876</p>
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384031.png"></a>
+                <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384021.png"></a>
+                <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384017.png"></a>
+            </div>
+        </footer>
+
+</body>
+
+</html>

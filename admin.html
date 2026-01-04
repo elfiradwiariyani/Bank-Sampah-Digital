@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Bank Sampah Digital</title>
+    <link rel="stylesheet" href="admin-style.css">
+    <script defer src="admin.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">♻️ Admin Panel</div>
+        <nav>
+            <a class="active" href="admin-dashboard.html">Dashboard</a>
+            <a href="admin-verifikasi.html">Verifikasi Setoran</a>
+            <a href="admin-reward.html">Kelola Reward</a>
+            <a href="admin-sampah.html">Jenis Sampah</a>
+            <!-- DROPDOWN MENU LAPORAN -->
+            <div class="dropdown">
+                <button class="dropbtn">Laporan ▼</button>
+                <div class="dropdown-content">
+                    <a href="laporan-setoran.html">Laporan Setoran</a>
+                    <a href="laporan-reward.html">Laporan Reward</a>
+                    <a href="laporan-user.html">Laporan User</a>
+                </div>
+            </div>
+            <a href="admin-profil.html">Profil</a>
+        </nav>
+    </header>
+
+    <!-- HERO ADMIN -->
+    <section class="hero-admin">
+        <h1>Selamat Datang, Admin! 🌿</h1>
+        <p>Kelola seluruh aktivitas Bank Sampah secara modern & efisien.</p>
+    </section>
+
+    <!-- STATISTICS BOX -->
+    <section class="stats">
+
+        <a href="admin-verifikasi.html" class="stat-card admin">
+            <img src="https://cdn-icons-png.flaticon.com/512/992/992651.png" class="stat-icon">
+            <h3>Setoran Pending</h3>
+            <p id="pendingCount">0</p>
+            <span class="stat-btn">Periksa Sekarang ➜</span>
+        </a>
+
+        <a href="laporan-user.html" class="stat-card admin">
+            <img src="https://cdn-icons-png.flaticon.com/512/747/747376.png" class="stat-icon">
+            <h3>Total Pelanggan</h3>
+            <p id="userCount">0</p>
+            <span class="stat-btn">Lihat Data ➜</span>
+        </a>
+
+        <a href="admin-reward.html" class="stat-card admin">
+            <img src="https://cdn-icons-png.flaticon.com/512/3157/3157421.png" class="stat-icon">
+            <h3>Reward Tersedia</h3>
+            <p id="rewardCount">0</p>
+            <span class="stat-btn">Kelola Reward ➜</span>
+        </a>
+
+        <a href="admin-sampah.html" class="stat-card admin">
+            <img src="https://cdn-icons-png.flaticon.com/512/565/565547.png" class="stat-icon">
+            <h3>Jenis Sampah</h3>
+            <p id="sampahCount">0</p>
+            <span class="stat-btn">Kelola Data ➜</span>
+        </a>
+
+    </section>
+    <!-- ANNOUNCEMENT -->
+    <section class="announce">
+        <h2>📢 Informasi Penjemputan</h2>
+        <p>
+            Jadwal penjemputan setoran pelanggan dilakukan pada <b>H+2</b> setelah input.
+            Admin dapat mengubah jadwal pada menu verifikasi jika diperlukan.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2025 Bank Sampah Digital | Administrator Panel</p>
+    </footer>
+
+</body>
+
+</html>

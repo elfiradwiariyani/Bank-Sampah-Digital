@@ -1,0 +1,318 @@
+body {
+    font-family: 'poppins', sans-serif;
+    margin: 0;
+    background: #e8f7e4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4fff4;
+}
+
+/* HEADER */
+header {
+    background: #17713a;
+    padding: 15px 40px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+}
+
+nav .active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.info-section {
+    text-align: center;
+    padding: 20px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+}
+
+.calc-section {
+    background: #ffffff;
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.calc-box label {
+    display: block;
+    margin-top: 10px;
+}
+
+.calc-box input,
+.calc-box select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 2px solid #2f8f2f;
+    border-radius: 10px;
+}
+
+#calcBtn {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #2f8f2f;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#calcBtn:hover {
+    background: #37b137;
+}
+
+.result {
+    margin-top: 15px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.add-btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    background: #17713a;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+.add-btn:hover {
+    background: #1e8f47;
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #ffffff;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.input-row img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.input-row select,
+.input-row input {
+    padding: 7px;
+    border-radius: 10px;
+    border: 2px solid #2f8f2f;
+}
+
+.remove-btn {
+    background: #d9534f;
+    color: white;
+    border: none;
+    padding: 7px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background: #c9302c;
+}
+
+.total-box {
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 12px;
+    font-size: 20px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* FOOTER */
+footer {
+    background: #155c2b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.social-icons img {
+    width: 32px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+/* ================= HEADER FLEX FIX ================= */
+.topbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    /* KUNCI */
+    padding: 15px 40px;
+}
+
+.topbar .nav-menu {
+    display: flex;
+    gap: 18px;
+    margin-left: auto;
+    /* dorong ke kanan */
+    margin-right: 12px;
+    flex-wrap: wrap;
+}
+
+.topbar .nav-menu a {
+    white-space: nowrap;
+    /* teks tidak pecah */
+}
+
+/* ================= MENU HOVER & ACTIVE ================= */
+.nav-menu a {
+    text-decoration: none;
+    position: relative;
+}
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}
+
+.nav-menu a.active {
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+/* ================= DARK MODE ================= */
+body.dark {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+/* HEADER & FOOTER */
+body.dark .topbar,
+body.dark footer {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+/* CARD & BOX */
+body.dark .card,
+body.dark .calc-section,
+body.dark .input-row,
+body.dark .total-box {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* TEXT */
+body.dark h2,
+body.dark h3,
+body.dark p,
+body.dark span {
+    color: #e5e7eb;
+}
+
+/* INPUT */
+body.dark input,
+body.dark select {
+    background: #020617;
+    color: #e5e7eb;
+    border-color: #334155;
+}
+
+@media (max-width: 768px) {
+    .topbar {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .topbar .nav-menu {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .input-row {
+        flex-wrap: wrap;
+    }
+}
+
+/* ================= HEADER ALIGN FIX FINAL ================= */
+
+/* pastikan header flex konsisten */
+.topbar {
+    display: flex;
+    align-items: center;
+}
+
+/* NAV MEPET KE TOMBOL DARK MODE */
+.topbar .nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    /* jarak rapi seperti dashboard */
+    margin-left: auto;
+    /* KUNCI: dorong ke kanan */
+    margin-right: 8px;
+    /* mepet ke tombol 🌙 */
+}
+
+/* HILANGKAN MARGIN LAMA DI LINK */
+.topbar .nav-menu a {
+    margin: 0;
+    /* KUNCI */
+    white-space: nowrap;
+}

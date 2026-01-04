@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Reward | Admin Panel</title>
+
+    <link rel="stylesheet" href="admin-style.css">
+    <link rel="stylesheet" href="laporan-reward.css">
+    <script defer src="laporan-reward.js"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">♻️ Admin Panel</div>
+        <nav>
+            <a href="admin.html">Dashboard</a>
+            <a href="admin-verifikasi.html">Verifikasi Setoran</a>
+            <a href="admin-reward.html">Kelola Reward</a>
+            <a href="admin-sampah.html">Jenis Sampah</a>
+
+            <div class="dropdown">
+                <button class="dropbtn">Laporan ▼</button>
+                <div class="dropdown-content">
+                    <a href="laporan-setoran.html">Laporan Setoran</a>
+                    <a class="active" href="laporan-reward.html">Laporan Reward</a>
+                    <a href="laporan-user.html">Laporan User</a>
+                </div>
+            </div>
+
+            <a href="admin-profil.html">Profil</a>
+        </nav>
+    </header>
+
+    <!-- TITLE -->
+    <section class="title-wrap">
+        <h1>Laporan Reward</h1>
+        <p>Rekap seluruh klaim reward oleh pengguna.</p>
+    </section>
+
+    <!-- STAT -->
+    <section class="stats-grid">
+        <div class="stat-card">
+            <h4>Total Klaim</h4>
+            <p id="totalKlaim">0</p>
+        </div>
+        <div class="stat-card">
+            <h4>Selesai</h4>
+            <p id="totalSelesai">0</p>
+        </div>
+        <div class="stat-card">
+            <h4>Diproses</h4>
+            <p id="totalProses">0</p>
+        </div>
+        <div class="stat-card">
+            <h4>Ditolak</h4>
+            <p id="totalTolak">0</p>
+        </div>
+    </section>
+
+    <!-- FILTER -->
+    <section class="filter-box">
+        <div class="filter-row">
+            <input type="date" id="filterStart">
+            <input type="date" id="filterEnd">
+            <select id="filterStatus">
+                <option value="all">Semua Status</option>
+                <option value="Diproses">Diproses</option>
+                <option value="Selesai">Selesai</option>
+                <option value="Ditolak">Ditolak</option>
+            </select>
+            <button id="btnCari" class="btn-primary">Cari</button>
+            <button id="btnReset" class="btn-muted">Reset</button>
+        </div>
+    </section>
+
+    <!-- 🔥 GRAFIK (INI YANG HILANG KEMARIN) -->
+    <section class="chart-section">
+        <h3>Grafik Klaim Reward per Jenis</h3>
+        <div id="rewardChart" class="chart-wrapper"></div>
+    </section>
+
+    <!-- TABLE -->
+    <section class="table-wrap">
+        <h3>Riwayat Klaim Reward</h3>
+
+        <div class="table-scroll">
+            <table id="tableReward">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>User</th>
+                        <th>Reward</th>
+                        <th>Poin</th>
+                        <th>Alamat</th>
+                        <th>No HP</th>
+                        <th>No Rekening</th>
+                        <th>Tanggal</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </section>
+
+    <button id="btnExportCSV" class="btn-primary" style="float:right;margin-top:10px;">
+        Export CSV
+    </button>
+    <!-- MODAL EDIT -->
+    <div class="modal" id="modalReward">
+        <div class="modal-content">
+            <h3>Edit Reward</h3>
+
+            <div class="form-group">
+                <label>User</label>
+                <input id="editUser">
+            </div>
+
+            <div class="form-group">
+                <label>Reward</label>
+                <input id="editReward">
+            </div>
+
+            <div class="form-group">
+                <label>Poin</label>
+                <input type="number" id="editPoin">
+            </div>
+
+            <div class="form-group">
+                <label>Status</label>
+                <select id="editStatus">
+                    <option>Diproses</option>
+                    <option>Selesai</option>
+                    <option>Ditolak</option>
+                </select>
+            </div>
+
+            <!-- 🔥 GROUP PENGIRIMAN -->
+            <div class="form-group">
+                <label>Alamat Pengiriman</label>
+                <input id="editAlamat" placeholder="Untuk reward barang">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>No HP Tujuan</label>
+                    <input id="editNoHp" placeholder="Untuk pulsa">
+                </div>
+
+                <div class="form-group">
+                    <label>No Rekening</label>
+                    <input id="editNoRek" placeholder="Untuk tarik dana">
+                </div>
+            </div>
+
+            <div class="modal-actions">
+                <button class="btn-primary" onclick="simpanReward()">Simpan</button>
+                <button class="btn-muted" onclick="tutupModal()">Batal</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2025 Bank Sampah Digital | Administrator Panel</p>
+        </footer>
+
+</body>
+
+</html>
